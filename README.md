@@ -15,7 +15,7 @@ This sample illustrates the common mail-merge workflow in a Blazor application: 
 ## Prerequisites
 
 - Visual Studio 2022 (or later)
-- .NET SDK (6.0 or later)
+- .NET SDK 10.0 or later
 
 ## Setup & Running Steps
 
